@@ -244,7 +244,7 @@ You create a review site with two SharePoint groups. **AB650-Review-Finance** is
 
 1. Go back to **Advanced permissions settings**, and repeat the previous two steps to create `AB650-Review-Internal` with **Read** permission. Add **Diego Siciliani** and **Nestor Wilke**.
 
-1. Switch to **SEA-DEV2**. In Microsoft Edge, open an InPrivate window, go to `https://<yourtenant>`, and sign in as `PattiF@<yourtenant>.onmicrosoft.com` with the user password provided by your lab hoster. 
+1. Switch to **SEA-DEV2**. In Microsoft Edge, open an InPrivate window, go to `https://<yourtenant>.sharepoint.com`, and sign in as `PattiF@<yourtenant>.onmicrosoft.com` with the user password provided by your lab hoster. 
 
 1. If prompted, respond to the sign-in dialogs as follows:
    - On **Stay signed in?**, select **No**.
